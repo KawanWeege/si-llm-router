@@ -1,0 +1,7 @@
+6
+Import the file ./solomon100/r101.txt that's an instance of the solomon VRP-TW benchmark
+
+Ignore all restrictions. Generate exactly four routes, one per quadrant, for the set of customers, where the depot is located at the intersection of the axes (the origin). Each route must start and end at the depot and may only include customers that belong to that quadrant. Optimize each route ignoring all restrictions, minimizing distances.
+
+Please save the statistics of the solution generated, with the sequence, the total distance, the total duration in the file logs/statistics_c101_{timestamp_now}.txt. I also want you to plot the solution for me, saving the figure in the file logs/plot_c101_{timestamp_now}.png.
+

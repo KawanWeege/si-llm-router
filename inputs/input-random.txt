@@ -1,0 +1,7 @@
+6
+Generate around 50 random customers, each customer containing an X and Y axis varying between -100, -100 to 100 100. I want the depot to be in the center (0, 0). Generate three random demands for these customers. Also, for each customer, include an ability tag, where a customer can have the following abilities: A, B, C. For each customer, also include a list of available time windows, and a servicing time. Generate 5 vehicle types, each with 3 random capacities, a random ability, a random fixed and variable cost and with a fleet size of 5 vehicles each.
+
+Optimize this instance for me, minimizing total costs. Consider multiple time windows (a vehicle must not arrive after the due date of the last time window of the customer), abilities (a vehicle must serve clients with the same ability of the vehicle) and multiple capacities (a vehicle has 3 capacities, and none of them must extrapolate).
+
+Please save the statistics of the solution generated, with the sequence, the total distance, the total duration in the file logs/statistics_c101_{timestamp_now}.txt. I also want you to plot the solution for me, saving the figure in the file logs/plot_c101_{timestamp_now}.png.
+

@@ -1,0 +1,113 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+wheelhouse/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Jupyter
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv / poetry
+Pipfile.lock
+poetry.lock
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs / editors
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+
+# Pyre
+.pyre/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs / runtime files
+logs/
+*.log
+*.pid
+*.pid.lock
+
+# Environment / secrets
+.env
+.env.*.local
+.env.local
+.envrc
+secrets.yml
+*.key
+*.pem
+*.crt
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Databases
+*.db
+*.sqlite3
+
+# Sphinx build
+docs/_build/
+
+# Misc
+*.swp
+*.swo
+*.bak
+*.tmp
+*.temp

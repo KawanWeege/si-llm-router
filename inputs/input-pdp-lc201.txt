@@ -1,0 +1,7 @@
+6
+Import the file ./pdp_100/lc201.txt that's an instance of the Li & Lim PDVRP-TW benchmark. The first line corresponds to the vehicle, where the first number is number of vehicles, the second is the vehicle capacity, and the last is unused. Subsequent lines are relative to the nodes, where the first node corresponds to the depot. The first number is the task number, the second and third corresponds to the x and y coordinates, the fourth and fifth are the earliest and latest values of the time window, the sixth is the service time, the seventh corresponds to the pickup index for this delivery node (if it's zero, then this node is a pickup), and the eighth is the delivery index of this pickup node (if it's zero, then this node is a delivery).
+
+Optimize the instance for me, by first minimizing routes, then minimizing distances. Consider time window, vehicle capacity and pick and delivery constraints
+
+Please save the statistics of the solution generated, with the sequence, the total distance, the total duration in the file logs/statistics_lc201_{timestamp_now}.txt. I also want you to plot the solution for me, saving the figure in the file logs/plot_lc201_{timestamp_now}.png.
+

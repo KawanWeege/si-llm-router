@@ -1,0 +1,7 @@
+8
+Generate a random set of services and vehicles for a Capacitated Vehicle Routing Problem. Remember to add coordinates
+
+Create a routing plan that prioritizes the minimization of vehicles, then minimizes distances.
+
+Plot the data for me. Also show a table with the data
+

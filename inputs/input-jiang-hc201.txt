@@ -1,0 +1,7 @@
+6
+Import the file ./jiang100/c201.txt that's an instance of the Jiang HVRP-TW benchmark
+
+Optimize the instance for me by minimizing total costs. Consider vehicle capacity, time windows and vehicle return times
+
+Please save the statistics of the solution generated, with the sequence, the total distance, the total duration in the file logs/statistics_hc201_{timestamp_now}.txt. I also want you to plot the solution for me, saving the figure in the file logs/plot_hc201_{timestamp_now}.png.
+

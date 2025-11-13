@@ -1,0 +1,7 @@
+6
+Import the file ./solomon100/c101.txt that's an instance of the solomon VRP-TW benchmark
+
+Optimize the instance for me, by first minimizing routes, then minimizing distances. Consider time window and vehicle capacity constraints
+
+Please save the statistics of the solution generated, with the sequence, the total distance, the total duration in the file logs/statistics_c101_{timestamp_now}.txt. I also want you to plot the solution for me, saving the figure in the file logs/plot_c101_{timestamp_now}.png.
+

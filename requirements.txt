@@ -1,0 +1,8 @@
+google-generativeai
+matplotlib
+pandas
+numpy
+ortools
+networkx
+geopy
+scipy
